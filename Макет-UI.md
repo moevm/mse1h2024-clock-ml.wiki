@@ -1,1 +1,1 @@
-![zxc](https://github.com/moevm/mse1h2024-clock-ml/assets/85800728/76f0156e-e408-4b66-acdb-2807decb6221)
+![Group 6](https://github.com/moevm/mse1h2024-clock-ml/assets/85800728/0f0e73f8-075d-4b0d-abfb-ef4908511a42)
